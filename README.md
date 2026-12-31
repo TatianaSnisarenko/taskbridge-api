@@ -81,6 +81,7 @@ The platform also includes moderation-oriented flows: task/project reports, task
 | Testing         | Jest, Supertest, Testcontainers                  |
 | Code Quality    | ESLint 9, Prettier 3, Husky, custom ESLint rules |
 | Infrastructure  | Docker, Docker Compose                           |
+| Caching         | Redis                                            |
 
 ## Architecture
 
@@ -141,8 +142,8 @@ docker/                  container entrypoint
 ### Installation
 
 ```bash
-git clone <repository-url>
-cd diploma-project-backend
+git clone https://github.com/TatianaSnisarenko/taskbridge-api.git
+cd taskbridge-api
 npm install
 cp .env.example .env
 docker compose up -d db
